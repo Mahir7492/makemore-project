@@ -1,0 +1,15 @@
+{
+  "steps": 20000,
+  "split_counts": [
+    23595,
+    2949,
+    2950
+  ],
+  "character_examples": [
+    169134,
+    21141,
+    21053
+  ],
+  "tracking": true,
+  "torch_version": "2.15.0+cpu"
+}

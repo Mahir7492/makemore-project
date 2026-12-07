@@ -1,0 +1,14 @@
+Running 01_bigram.ipynb
+PASS 01_bigram.ipynb
+Running 02_mlp_model.ipynb
+PASS 02_mlp_model.ipynb
+Running 04_activations_batchnorm.ipynb
+PASS 04_activations_batchnorm.ipynb
+Running 03_model_comparison.ipynb
+PASS 03_model_comparison.ipynb
+Running 05_mlflow_experiments.ipynb
+2026/12/06 22:02:57 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/06 22:02:57 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/06 22:02:57 INFO mlflow.store.db.utils: Updating database tables
+2026/12/06 22:02:59 INFO mlflow.tracking.fluent: Experiment with name 'Makemore notebook evidence' does not exist. Creating a new experiment.
+PASS 05_mlflow_experiments.ipynb

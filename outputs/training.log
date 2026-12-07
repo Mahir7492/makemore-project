@@ -1,0 +1,8 @@
+Could not save font_manager cache [Errno 28] No space left on device
+2026/12/06 21:31:55 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/06 21:31:55 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/06 21:31:55 INFO mlflow.store.db.utils: Updating database tables
+2026/12/06 21:31:57 INFO mlflow.tracking.fluent: Experiment with name 'Makemore' does not exist. Creating a new experiment.
+{'model': 'bigram', 'train_loss': 2.5037154702987903, 'validation_loss': 2.5062605134868265, 'test_loss': 2.5087464860356157, 'perplexity': 12.289515322162107, 'parameters': 729}
+{'model': 'mlp', 'train_loss': 2.1561553210606124, 'validation_loss': 2.178476774525064, 'test_loss': 2.1809446682461378, 'perplexity': 8.854667031795763, 'parameters': 6097}
+{'model': 'batchnorm', 'train_loss': 2.175462611653334, 'validation_loss': 2.1920270007220863, 'test_loss': 2.1975465090615796, 'perplexity': 9.002897851958455, 'parameters': 6197}

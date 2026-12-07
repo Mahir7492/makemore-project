@@ -1,0 +1,9 @@
+test_batchnorm_inference (test_models.Tests.test_batchnorm_inference) ... ok
+test_checkpoints (test_models.Tests.test_checkpoints) ... ok
+test_data (test_models.Tests.test_data) ... ok
+test_gradients (test_models.Tests.test_gradients) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.473s
+
+OK
